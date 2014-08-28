@@ -1,5 +1,4 @@
 ## Fields explanation
-* **Id:** Internal DB key of the property, automatically created and auto-incremented.
 * **Ref:** Property reference. Auto-generated if not set. 
 * **Title:** Property title. If not set, a title will be generated and displayed like this : _{property type} on {town}_. This generated title is not saved into the database.
 * **Alias:** Used to construct SEF urls like /properties/13-nice-house.html. In this example, _nice-house_ is the alias. Auto generated on property title if not set.
@@ -38,7 +37,30 @@ _Note : the currency symbol must be defined in JEA options. By default € is us
 * **Floor, Floors number, Number of rooms, Number of bedrooms, Number of bathrooms, Number of toilets**: Integer values used for the search. Not displayed if not set.
 * **Amenities:** multiple choice of amenities used for the search purpose. See [[Features management]].
 
+### Publication info
+* **Id:** Internal DB key of the property, automatically created and auto-incremented.
+* **Hits:** Records the number of hits for the property.
+* **Status:** Set whether or not the property is published.
+* **Access:** Set the view level access
+* **Language:** Set the property language (used for multilingual purpose) 
+* **Featured:** Used to display property into modules [mod_jea_emphasis](https://github.com/JoomlaEstateAgency/mod_jea_emphasis) or [mod_jea_slider](https://github.com/JoomlaEstateAgency/mod_jea_slider).
+* **Slogan:** Used to display an emphasized message like «Sold», «exclusivity». Defined as feature. See [[Features management]].
+* **Created Date:** Created date, used for sort purpose.
+* **Modified Date:** Modified date.
+* **Start Publishing:** A date to publish the property.
+* **Finish Publishing:** An date to unpublish  the property.
+* **Created by:** Joomla user. The user email is used to receive contact form message if «Send email to author» option is set on Yes in JEA options.
+
 ## Pictures
+
+Property can have unlimited number of pictures. However, upload is limited to 3 pictures (by default). You can increase this number in JEA options > pictures > Upload image number. 
+_Note : these uploaded pictures are not resized._
+
+Properties pictures are located in /images/com_jea folder. You can access them with the Joomla Media Manager.
+
+Thumbnails sizes are set in JEA options > pictures.
+
+In the property pictures panel, there is the possibility to reorder items. The picture at the top of the list is the property main picture.
 
 ## Contact form
 
