@@ -53,7 +53,7 @@ _Note : the currency symbol must be defined in JEA options. By default € is us
 
 ## Pictures
 
-Property can have unlimited number of pictures. However, upload is limited to 3 pictures (by default). You can increase this number in JEA options > pictures > Upload image number. 
+Property can have unlimited number of pictures. However, upload is limited to 3 pictures (by default). You can increase this number in **JEA options > pictures > Upload image number**. 
 _Note : these uploaded pictures are not resized._
 
 Properties pictures are located in /images/com_jea folder. You can access them with the Joomla Media Manager.
@@ -71,8 +71,7 @@ To avoid Spam, it's possible to activate a captha in **JEA options > Property di
 
 ## Google map
 A Google map can be displayed on the property layout by choosing «yes» in **JEA options > Property display >   Google map**.
-By default the map tries to use coordinates (latitude and longitude) to place a marker ([see how to find coordinates](#Localization).
-
+By default the map tries to use coordinates (latitude and longitude) to place a marker ([See how to find coordinates](#localization)). If no coordinates are set for the property, the map will try to geolocalize with the fields address, town and department if they are set.
 
 ## Permissions
 
@@ -91,9 +90,15 @@ Moreover, it's possible to set permissions for each property :
 * **Edit**: Allows a user group to edit the property.
 * **Edit State**: Allows a user group to change Publication info of the property.
 
-
-
 ## Menu items
+
+JEA offers five type of menu items:
+
+* **Form layout**: Used to display a form to submit a new property. The user can login before or after to post the new property.
+* **Geolocalized search layout**: Displays a search form interacting with a Google map. Note : The properties must have latitude and longitude set in order to appear on the map otherwise, they are not displayed.
+* **Properties layout**: Displays a (filtered) list of properties.
+* **Properties management layout**: Displays a list of properties which can be managed by an user
+* **Search layout**: Displays a search form
 
 
 
