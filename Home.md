@@ -17,7 +17,7 @@ _Please note that this is very much a work in progress. You can help by contribu
 * [[Customize JEA's layouts|Customize-jea-layouts]]
 * [[Customize JEA's workflow|Customize-jea-workflow]]
 * [[Extend JEA]]
-* [[Tutorial : Customize the property layout|Tutorial-Customize-the property-layout]]
+* [[Tutorial : Customize the property layout|Tutorial-Customize-the-property-layout]]
 * [[How contribute]]
 
 ### Project life
